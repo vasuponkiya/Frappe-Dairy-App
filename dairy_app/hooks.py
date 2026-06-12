@@ -44,7 +44,7 @@ app_license = "mit"
 
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
-# doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
+doctype_list_js = {"Milk Collection" : "public/js/milk_collection_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
 
@@ -137,13 +137,16 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+    "Purchase Receipt": {
+        "on_submit": "dairy_app.dairy_management_app.api.update_mc_on_pr_submit",
+        "on_cancel": "dairy_app.dairy_management_app.api.clear_mc_on_pr_cancel"
+    
+    },
+    "Sales Invoice": {
+        "on_submit": "dairy_app.dairy_management_app.api.update_ms_on_SI_submit"
+    },
+}
 
 # Scheduled Tasks
 # ---------------

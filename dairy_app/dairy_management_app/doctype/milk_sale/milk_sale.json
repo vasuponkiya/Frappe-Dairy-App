@@ -1,0 +1,161 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-26 18:17:42.563163",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_mje1",
+  "amended_from",
+  "cutomer_datails_section",
+  "customer",
+  "customer_group",
+  "is_retail",
+  "customer_name",
+  "column_break_locq",
+  "date",
+  "shift",
+  "sales_invoice",
+  "section_break_lifg",
+  "milk_type",
+  "qty",
+  "column_break_oljl",
+  "rate",
+  "total_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_mje1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Milk Sale",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "Walk-in-Customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Customer Name"
+  },
+  {
+   "fieldname": "section_break_lifg",
+   "fieldtype": "Section Break",
+   "label": "Milk Info"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "Morning\nEvening"
+  },
+  {
+   "fieldname": "milk_type",
+   "fieldtype": "Link",
+   "label": "Milk Type",
+   "no_copy": 1,
+   "options": "Item"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Quantity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Rate",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "cutomer_datails_section",
+   "fieldtype": "Section Break",
+   "label": "Cutomer Datails"
+  },
+  {
+   "fetch_from": "customer.customer_group",
+   "fieldname": "customer_group",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Customer Group"
+  },
+  {
+   "fieldname": "column_break_locq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oljl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Sales Invoice",
+   "no_copy": 1,
+   "options": "Sales Invoice"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_retail",
+   "fieldtype": "Check",
+   "label": "Is Retail"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-31 10:54:21.294703",
+ "modified_by": "Administrator",
+ "module": "Dairy Management App",
+ "name": "Milk Sale",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
